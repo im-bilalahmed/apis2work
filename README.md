@@ -1,17 +1,15 @@
-# apis2work
+Flutter Books REST API App
 
-A new Flutter project.
+A clean Flutter application demonstrating how to fetch and display live book data from a REST API using the http package.
 
-## Getting Started
+Features
 
-This project is a starting point for a Flutter application.
+• REST API Integration: Fetches book records asynchronously (async/await) via HTTP GET requests.
+• JSON Parsing: Converts raw JSON arrays into strongly-typed Dart model classes (ModelBooks).
+• Dynamic UI & State Management: Displays a loading indicator (CircularProgressIndicator) while fetching data and renders the list using ListView.builder.
 
-A few resources to get you started if this is your first Flutter project:
+Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+• Framework: Flutter
+• Language: Dart
+• Package: http
